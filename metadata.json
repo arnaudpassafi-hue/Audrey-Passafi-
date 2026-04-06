@@ -1,0 +1,5 @@
+{
+  "name": "SocialSync MVP",
+  "description": "Une application sociale moderne combinant les meilleures fonctionnalités de TikTok, Instagram et X, construite avec React et Tailwind CSS.",
+  "requestFramePermissions": []
+}
